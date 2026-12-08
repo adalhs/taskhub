@@ -5,7 +5,7 @@
 - [x] 1.1 Install a .NET 10 SDK and verify `dotnet --list-sdks` shows a 10.0.x entry
 - [x] 1.2 Add `global.json` (SDK `10.0.100`, `rollForward: latestFeature`, `allowPrerelease: false`) and verify `dotnet --version` in the repo root prints a 10.0.x version
 - [x] 1.3 Create `TaskHub.slnx` at the repo root and the four projects (`dotnet new webapi --use-controllers --no-openapi` for Api, `classlib` for Application and Infrastructure, `xunit` for Tests) in `src/` and `tests/`; add all to the solution and verify `dotnet sln list` shows the four projects, each targeting `net10.0`
-- [x] 1.4 Add project references (Api ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ Application, Infrastructure; Infrastructure ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ Application; Tests ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ Api, Application, Infrastructure) and verify `dotnet build` succeeds
+- [x] 1.4 Add project references (Api → Application, Infrastructure; Infrastructure → Application; Tests → Api, Application, Infrastructure) and verify `dotnet build` succeeds
 
 ## 2. Template cleanup and Api baseline
 
