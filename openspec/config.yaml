@@ -1,0 +1,33 @@
+schema: spec-driven
+
+context: |
+  TaskHub is a multi-tenant project management SaaS.
+
+  Project constraints:
+  - Prioritize maintainability, security, and testability.
+  - Favor simplicity over premature abstraction or optimization.
+  - Design for multi-tenancy and tenant data isolation.
+  - Never commit secrets or credentials to source control.
+  - Follow established industry standards and best practices.
+  - Develop incrementally through small, focused changes.
+  - Keep documentation consistent with the implementation.
+  - Do not describe planned features as already implemented.
+
+rules:
+  proposal:
+    - Always explicitly define what is out of scope.
+    - Keep each proposal focused on a specific capability.
+
+  design:
+    - Explain the reasoning behind architectural decisions.
+    - Document relevant alternatives and trade-offs.
+    - Avoid introducing unnecessary dependencies.
+
+  specs:
+    - Define clear, testable acceptance criteria.
+    - Include relevant failure scenarios.
+
+  tasks:
+    - Break implementation into small, logical steps.
+    - Include relevant automated tests.
+    - Update relevant documentation when necessary.
